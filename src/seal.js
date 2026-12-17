@@ -12,6 +12,8 @@ const PROVIDERS = [
   ['mistral', 'Mistral', 'https://api.mistral.ai/v1', 'bearer'],
   ['deepseek', 'DeepSeek', 'https://api.deepseek.com/v1', 'bearer'],
   ['groq', 'Groq', 'https://api.groq.com/openai/v1', 'bearer'],
+  ['cerebras', 'Cerebras', 'https://api.cerebras.ai/v1', 'bearer'],
+  ['deepinfra', 'DeepInfra', 'https://api.deepinfra.com/v1/openai', 'bearer'],
   ['together', 'Together', 'https://api.together.xyz/v1', 'bearer'],
   ['fireworks', 'Fireworks', 'https://api.fireworks.ai/inference/v1', 'bearer'],
   ['openrouter', 'OpenRouter', 'https://openrouter.ai/api/v1', 'bearer'],
